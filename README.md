@@ -5,4 +5,4 @@ project name : coffee-shop
 ชื่อและรหัสนิสิต : นางสาวพณิตา ชาญเดช 67313936
 คำอธิบาย : แสดงเมนูกาแฟต่างๆ
 
-How to start : npm install & npm run git add .
+How to start : npm install & npm run
