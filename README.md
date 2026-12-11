@@ -1,5 +1,5 @@
 # Coffee Shop (273372)
-# Coffee Shop ร้านกาแฟ ของ พณิตาgit add .
+# Coffee Shop ร้านกาแฟ ของ พณิตา
 
 project name : coffee-shop
 ชื่อและรหัสนิสิต : นางสาวพณิตา ชาญเดช 67313936
